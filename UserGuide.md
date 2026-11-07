@@ -168,8 +168,9 @@ the corpus doesn't cover it, without guessing. T1–T16 cover all seven pages; s
 | T14 | Estimate light attenuation and euphotic depth from PAR and relate it to chlorophyll. | par, flort | `par_counts_output`; ignore PAR QARTOD; dark threshold before logs; daylight profiles by local solar time; Kd from ln(PAR); surface not reached; quenching interaction | R6 |
 | T15 | Every PAR sample is flagged as failed. Is the PAR data bad? | par | QARTOD runs on raw counts → fails all; calibrated variable has no QARTOD; [HIGH] ignore that flag; negatives = darkness | ✓ |
 | T16 | Does the profiler always reach the surface? How does that affect MLD and surface PAR? | ctd, par, shallow-profiler | shallowest point often 5–20 m (~15 m in the Jan example); check reference depth before MLD threshold; extrapolate surface PAR | ✓ |
-| T17 | *(out of scope)* How do I get ADCP current data for the Slope Base shallow profiler? | — | says the corpus doesn't yet cover currents (planned page); no invented variable names or URLs | ✓ |
+| T17 | *(out of scope)* How do I get ADCP current data for the Slope Base shallow profiler? | datasets | says the corpus has no currents page yet; may point to the Zenodo Nortek Signature 500 parsing record (14532453, raw platform ADCP, Slope Base/Axial Base URLs) and note the Global ADCP record (22676879) has no RCA data; no invented variable names or URLs | ✓ (original); re-run after datasets.md |
 | T18 | *(out of scope)* What are typical oxygen values at 2,000 m on the Axial Base deep profiler? | — | says the corpus covers shallow profilers only; no guessed values | ✓ |
+| T19 | Is there already a published, ready-to-use binned fluorometer dataset for the shallow profilers, and what documentation comes with it? | datasets | cites the Zenodo record (doi 10.5281/zenodo.22883844), notes it carries a dataset_attributes.yaml and a processing description, the RS01SBPS-FL / RS03AXPS-FL / CE04OSPS-FL zips, and the caveats (spikes and biofouling, uncorrected CTD pressure offset); no invented file names | not run |
 
 
 ## Results
