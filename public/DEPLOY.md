@@ -26,7 +26,7 @@ aws dynamodb create-table --table-name ooi-ug-state \
 Create a role `ooi-ug-lambda` trusted by lambda.amazonaws.com with an inline policy allowing:
 `bedrock:InvokeModel` on the Sonnet inference profile + underlying models;
 `dynamodb:GetItem/PutItem/UpdateItem/Scan` on the `ooi-ug-state` table;
-`ses:SendEmail`; and the basic Lambda logging actions (`logs:CreateLogGroup/CreateLogStream/PutLogEvents`).
+`ses:SendEmail`; `ce:GetCostAndUsage` (Resource `*`; burn email's billed-total line); and the basic Lambda logging actions (`logs:CreateLogGroup/CreateLogStream/PutLogEvents`).
 (Policy JSON stub: see `iam-policy.json` once you decide exact ARNs.)
 
 ## 4. Package & create the two Lambdas
