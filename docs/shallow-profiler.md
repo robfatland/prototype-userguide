@@ -71,6 +71,8 @@ Base profile index, medians):
   | CTD (T, S, density, DO), FLORT (chl, CDOM, backscatter), PAR | all 9 | ascent | hundreds–thousands (~1 Hz) |
   | Nitrate (SUNA) | #4 and #9 | ascent | ~150 |
   | pH (SAMI-pH), pCO₂ | #4 and #9 | descent, at the stops | ~10 |
+  | Spectrophotometer (OPTAA, ac-s) | #4 and #9 | ascent, stops at ~25 m | ~13,900 spectra (4 Hz) — see [optaa](optaa.md) |
+  | Spectral irradiance (SPKIR) | all 9, continuous incl. parked | ascent (daylight only) | 4 Hz — see [spkir](spkir.md) |
 
   *(argosy, `SensorTable.md`)* pH files also appear for the other 7 profiles, but those hold a
   single reading at the platform (~190 m), not a profile.

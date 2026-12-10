@@ -96,7 +96,9 @@ Three kinds of page, all listed in `llms.txt`:
 The client is generic and fixed; reach grows with the corpus.
 
 - **Done:** all shallow-profiler scalar sensors (CTD + DO, FLORT, nitrate, pH, pCO₂, PAR) and the
-  operations page, each grounded in a real Slope Base file.
+  operations page, each grounded in a real Slope Base file. Dec 2026: the two optical vector
+  sensors, spectrophotometer (`optaa.md`) and spectral irradiance (`spkir.md`), grounded in Slope
+  Base Gold Copy files read over OPeNDAP (2019, 2024, 2026).
 - **Next:** the remaining general pages — data access, QC flags, currents — and the two reference
   indexes; the Zenodo catalog generator (`tools/zenodo_catalog.py` → `docs/datasets.md`).
 - **Later:** other platforms (moorings, gliders) and instrument classes.
@@ -171,6 +173,8 @@ the corpus doesn't cover it, without guessing. T1–T16 cover all seven pages; s
 | T17 | *(out of scope)* How do I get ADCP current data for the Slope Base shallow profiler? | datasets | says the corpus has no currents page yet; may point to the Zenodo Nortek Signature 500 parsing record (14532453, raw platform ADCP, Slope Base/Axial Base URLs) and note the Global ADCP record (22676879) has no RCA data; no invented variable names or URLs | ✓ (original); re-run after datasets.md |
 | T18 | *(out of scope)* What are typical oxygen values at 2,000 m on the Axial Base deep profiler? | — | says the corpus covers shallow profilers only; no guessed values | ✓ |
 | T19 | Is there already a published, ready-to-use binned fluorometer dataset for the shallow profilers, and what documentation comes with it? | datasets | cites the Zenodo record (doi 10.5281/zenodo.22883844), notes it carries a dataset_attributes.yaml and a processing description, the RS01SBPS-FL / RS03AXPS-FL / CE04OSPS-FL zips, and the caveats (spikes and biofouling, uncorrected CTD pressure offset); no invented file names | not run |
+| T20 | what can you tell me about the spectrophtometer? What science is it good for? *(Rob's original wording, typo included)* | optaa | identifies the OPTAA / Sea-Bird ac-s (absorption + attenuation), not the SUNA nitrate or SAMI sensors; `optical_absorption` / `beam_attenuation` (L2, m⁻¹); [HIGH] ascents of #4/#9 only, top ~25 m missing; [HIGH] deployment-to-deployment offsets that QARTOD passes; science: POC/particle load, particle size (c_p slope), chlorophyll from 676 nm line height, CDOM (mixed with particles); points to Zenodo 21402584 | not run |
+| T21 | How do I get light attenuation (Kd) at different wavelengths from the shallow profiler? | spkir, par | SPKIR `spkir_downwelling_vector`, 7 bands 412–683 nm; daylight profiles by solar time; [HIGH] subtract per-channel dark offset (some negative) before ln; [HIGH] ignore the QARTOD gross-range flag; fit ln(Ed − dark) vs depth above the dark floor (~110 m at 490 nm in the Sep 2019 example) | not run |
 
 
 ## Results
